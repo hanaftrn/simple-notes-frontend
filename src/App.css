@@ -1,0 +1,36 @@
+.form-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.form-container input,
+.form-container textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.form-container input {
+  width: 200px;
+}
+
+.form-container textarea {
+  width: 300px;
+  height: 40px;
+  resize: none;
+}
+
+.form-container button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background-color: #2980b9;
+}
